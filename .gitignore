@@ -1,0 +1,25 @@
+# Rendered outputs
+*.mp4
+*.mov
+*.webm
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local variation logs
+variation-history.json
+**/variation-history.json
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
